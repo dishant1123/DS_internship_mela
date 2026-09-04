@@ -158,3 +158,13 @@ print(e.display())
 4. abstraction   :  hide  implementation    ----> from abc import ABC ----> abstract base class
 
 """
+
+
+def add():
+    yield 10 
+    yield 20
+    
+result = add()
+print(next(result))
+print(next(result))
+
