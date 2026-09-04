@@ -29,9 +29,9 @@ t.display()
     class b(a)
 2. multiple inheritance   vs  multi level 
 
-    class a                   class a 
-    class b                   class b(a)
-    class c(a,b)              class c(b)
+    class a                   class a       class emp 
+    class b                   class b(a)    class  managaer(emp)
+    class c(a,b)              class c(b)    class CEO(manager)
 
 3. hirarchical inheritance :  multiple parent class
 
